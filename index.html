@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juan José Ganchozo Reyes | Portafolio</title>
+  <style>
+    :root {
+      --primary: #1f2933;
+      --secondary: #4f46e5;
+      --background: #f9fafb;
+      --text: #374151;
+      --light: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 3rem;
+      background: #ffffff;
+      border-bottom: 1px solid var(--light);
+    }
+
+    header h1 {
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    nav a {
+      margin-left: 1.5rem;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: var(--secondary);
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 3rem auto;
+      padding: 0 2rem;
+    }
+
+    .principal {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .sobre-mi {
+      background: #ffffff;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    }
+
+    .sobre-mi h2 {
+      margin-bottom: 1rem;
+      color: var(--primary);
+    }
+
+    .sobre-mi p {
+      margin-bottom: 1.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.7rem 1.5rem;
+      background: var(--secondary);
+      color: #ffffff;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .btn:hover {
+      background: #4338ca;
+    }
+
+    .foto {
+      display: flex;
+      justify-content: center;
+    }
+
+    .foto div {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: var(--light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #6b7280;
+      font-size: 0.9rem;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    section {
+      margin-top: 4rem;
+    }
+
+    #proyectos ul {
+      list-style: none;
+      margin-top: 1rem;
+    }
+
+    #proyectos li {
+      background: #ffffff;
+      padding: 1rem;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.05);
+    }
+
+    #proyectos a {
+      color: var(--secondary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    #contacto {
+      text-align: center;
+      background: var(--secondary);
+      color: #ffffff;
+      padding: 3rem 2rem;
+      border-radius: 16px;
+    }
+
+    #contacto h2 {
+      margin-bottom: 1rem;
+    }
+
+    #contacto a {
+      display: inline-block;
+      margin-top: 1rem;
+      background: #ffffff;
+      color: var(--secondary);
+      padding: 0.8rem 2rem;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer {
+      margin-top: 4rem;
+      background: #ffffff;
+      border-top: 1px solid var(--light);
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+      color: #6b7280;
+    }
+
+    @media (max-width: 768px) {
+      .principal {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Juan José Ganchozo Reyes</h1>
+    <nav>
+      <a href="#sobre">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Correo</a>
+    </nav>
+    <div style="margin-left:auto; display:flex; gap:0.5rem; font-size:0.9rem;">
+      <button onclick="setLang('es')" style="background:none;border:1px solid #e5e7eb;border-radius:6px;padding:0.2rem 0.6rem;cursor:pointer;">ES</button>
+      <button onclick="setLang('en')" style="background:none;border:1px solid #e5e7eb;border-radius:6px;padding:0.2rem 0.6rem;cursor:pointer;">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="principal" id="sobre">
+      <div class="sobre-mi">
+        <h2 id="about-title">Sobre mí</h2>
+        <p id="about-p1">
+          Mi interés por la tecnología y la programación me ha llevado a formarme en el área de software, desarrollando bases sólidas en lógica, desarrollo web y programación. Actualmente curso Ingeniería en Software en Guayaquil, donde refuerzo mis conocimientos mediante proyectos académicos y personales.
+        </p>
+        <p id="about-p2">
+          Me considero una persona responsable, con facilidad para aprender y adaptarme a nuevos retos. Busco seguir creciendo a nivel técnico y profesional, adquirir experiencia práctica y aportar soluciones funcionales y bien estructuradas dentro del ámbito del desarrollo de software.
+        </p>
+        <a class="btn" href="Curriculum Juan.pdf" download>Descargar currículum</a>
+      </div>
+
+      <div class="foto">
+        <img src="yo.png" alt="Foto de Juan José Ganchozo Reyes" style="width:220px;height:220px;border-radius:50%;object-fit:cover;box-shadow:0 10px 20px rgba(0,0,0,0.15);" />
+      </div>
+    </section>
+
+    <section id="habilidades">
+      <h2 id="skills-title">Habilidades técnicas</h2>
+      <ul id="skills-list">
+        <li>Desarrollo web (HTML, CSS, JavaScript)</li>
+        <li>Programación en C++ y Java</li>
+        <li>Trabajo en equipo</li>
+        <li>Facilidad de aprendizaje</li>
+      </ul>
+    </section>
+
+    <section id="proyectos">
+      <h2>Proyectos</h2>
+      <ul>
+        <li>
+          <a href="https://gd.games/games/acdf6f27-46bb-44ab-8a28-0840ea0dc478" target="_blank">
+            Videojuego desarrollado en GD.Games
+          </a>
+        </li>
+        <li>
+          <a href="https://juangr221.github.io/Tienda-Grupo3/" target="_blank">
+            Proyecto web: Tienda en línea (HTML, CSS y JavaScript)
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contacto">
+      <h2 id="contact-title">Contáctame</h2>
+      <p id="contact-text">Puedes enviarme un mensaje usando el siguiente formulario:</p>
+
+      <form action="https://api.web3forms.com/submit" method="POST" style="max-width:500px;margin:2rem auto;text-align:left;">
+        <input type="hidden" name="access_key" value="b6939793-23ee-479c-8d29-f5eb13341a59" />
+
+        <label id="label-name">Nombre</label>
+        <input type="text" name="name" required style="width:100%;padding:0.6rem;margin-bottom:1rem;border-radius:6px;border:1px solid #ccc;" />
+
+        <label id="label-email">Correo electrónico</label>
+        <input type="email" name="email" required style="width:100%;padding:0.6rem;margin-bottom:1rem;border-radius:6px;border:1px solid #ccc;" />
+
+        <label id="label-message">Mensaje</label>
+        <textarea name="message" rows="4" required style="width:100%;padding:0.6rem;margin-bottom:1.2rem;border-radius:6px;border:1px solid #ccc;"></textarea>
+
+        <button type="submit" class="btn" style="width:100%;">Enviar mensaje</button>
+      </form>
+
+      <p style="text-align:center;font-size:0.85rem;color:#e5e7eb;">El mensaje será enviado directamente a mi correo electrónico.</p>
+    </section>
+  </main>
+
+  <footer>
+    <strong id="ref-title">Referencias</strong><br />
+    <span id="ref-text">Disponibles a solicitud. Información adicional puede ser proporcionada para fines académicos o profesionales.</span>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      if (lang === 'en') {
+        document.getElementById('about-title').innerText = 'About me';
+        document.getElementById('about-p1').innerText = 'My interest in technology and programming has led me to train in the field of software, building solid foundations in logic, web development, and programming. I am currently studying Software Engineering in Guayaquil, where I strengthen my knowledge through academic and personal projects.';
+        document.getElementById('about-p2').innerText = 'I consider myself a responsible person, with the ability to learn quickly and adapt to new challenges. I aim to continue growing technically and professionally, gain practical experience, and contribute functional and well-structured solutions within the software development field.';
+        document.getElementById('skills-title').innerText = 'Technical skills';
+        document.getElementById('contact-title').innerText = 'Contact me';
+        document.getElementById('contact-text').innerText = 'Email address';
+        document.getElementById('ref-title').innerText = 'References';
+        document.getElementById('ref-text').innerText = 'Available upon request. Additional information can be provided for academic or professional purposes.';
+      } else {
+        location.reload();
+      }
+    }
+  </script>
+
+</body>
+</html>
